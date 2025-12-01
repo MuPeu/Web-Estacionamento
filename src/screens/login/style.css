@@ -1,0 +1,30 @@
+.loginContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 135px;
+}
+
+.buttonsContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 100px;
+}
+
+.buttonSigIn{
+    width: 235px;
+    height: 85px;
+    background-color: var(--neutralWhite);
+}
+
+.buttonSigUn{
+    width: 365px;
+    height: 85px;
+    background-color: var(--neutralWhite);
+}
+
+p {
+    font-size: var(--paragraph-normal);
+    color: var(--neutralBlack);
+}
