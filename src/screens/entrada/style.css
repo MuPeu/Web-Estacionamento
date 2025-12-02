@@ -1,0 +1,21 @@
+.entradaContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 100px;
+}
+
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 75px;
+}
+
+button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--neutralBlack);
+}

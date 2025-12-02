@@ -3,16 +3,12 @@ import './style.css'
 
 export default function Login() {
     return (
-        <LoginContainer class='loginContainer'>
+        <div class='loginContainer'>
             <Header title="Pytter Parking"/>
             <div className="buttonsContainer">
-                <button class='buttonSingIn' onClick={() => navigator.goTo(SingIn)}>
-                    <p>Entrar</p>
-                </button>
-                <button class='buttonSingUp' onClick={() => navigator.goTo(SingUp)}>
-                    <p>Cadastrar-se</p>
-                </button>
+                <button class='buttonSingIn' onClick={() => navigator.goTo(SingIn)}>Entrar</button>
+                <button class='buttonSingUp' onClick={() => navigator.goTo(SingUp)}>Cadastrar-se</button>
             </div>
-        </LoginContainer>
+        </div>
     )
 }

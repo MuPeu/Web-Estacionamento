@@ -1,0 +1,4 @@
+input {
+    background-image: url('../../assets/imgs/input.png');
+    font-size: var(--paragraph-input);
+}

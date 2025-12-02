@@ -1,11 +1,16 @@
+import { useNavigation } from '@react-navigation/native';
 import Header from '../../components/header'
 import './style.css'
 
 export default function PIX() {
-    return (
-        <PixContainer class='pixContainer'>
-            <Header button="close" title="PIX"/>
+    const navigation = useNavigation()
 
-        </PixContainer>
+    return (
+        <div class='pixContainer'>
+            <Header button="close" title="PIX"/>
+            <div class='qrContainer'>
+                <img src="../../assets/imgs/qrCode.png" alt="Qr-Code" />
+            </div>
+        </div>
     )
 }

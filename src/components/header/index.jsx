@@ -1,6 +1,9 @@
 import './style.css'
+import { useNavigation } from '@react-navigation/native';
 
 export default function Header(button, title) {
+    const navigation = useNavigation()
+
     if (button = "back"){
         navigatorAction = navigator.goBack()
         url = "../../assets/imgs/back.svg"
@@ -14,11 +17,11 @@ export default function Header(button, title) {
     }
 
     return (
-        <HeaderContainer class='headerContainer'>
+        <div class='headerContainer'>
             <button onClick={navigatorAction}>
-                <img src={url} alt='Header Button' />
+                <img src={url} alt='Header Button'/>
             </button>
             <h1>{title}</h1>
-        </HeaderContainer>
+        </div>
     )
 }

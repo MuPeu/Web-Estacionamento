@@ -3,9 +3,9 @@ import './style.css'
 
 export default function SingUp() {
     return (
-        <SingUpContainer class='singUpContainer'>
+        <div class='singUpContainer'>
             <Header button="close" title="Cadastro"/>
 
-        </SingUpContainer>
+        </div>
     )
 }

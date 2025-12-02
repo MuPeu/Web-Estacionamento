@@ -3,9 +3,9 @@ import './style.css'
 
 export default function SingIn() {
     return (
-        <SingInContainer class='singInContainer'>
+        <div class='singInContainer'>
             <Header button="close" title="Login"/>
 
-        </SingInContainer>
+        </div>
     )
 }

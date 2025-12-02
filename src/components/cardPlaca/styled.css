@@ -1,0 +1,4 @@
+button {
+    background-image: url('../../assets/imgs/placa.png');
+    font-size: var(--paragraph-normal);
+}

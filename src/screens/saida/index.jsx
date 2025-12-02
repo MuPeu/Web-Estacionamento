@@ -3,9 +3,9 @@ import './style.css'
 
 export default function Saida() {
     return (
-        <SaidaContainer class='saidaContainer'>
+        <div class='saidaContainer'>
             <Header button="back" title="Saída"/>
 
-        </SaidaContainer>
+        </div>
     )
 }
