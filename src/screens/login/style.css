@@ -28,3 +28,12 @@ p {
     font-size: var(--paragraph-normal);
     color: var(--neutralBlack);
 }
+
+button {
+    display: flex;
+    text-align: center;
+    text-justify: center;
+    font-size: var(--paragraph-normal);
+    color: var(--neutralBlack);
+    background-image: url(../../assets/imgs/button.png);
+}

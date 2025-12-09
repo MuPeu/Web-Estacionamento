@@ -1,6 +1,7 @@
 import { useNavigation } from '@react-navigation/native';
 import Header from '../../components/header'
 import Input from '../../components/input'
+import api from "../services/api";
 import './style.css'
 
 export default function Entrada() {

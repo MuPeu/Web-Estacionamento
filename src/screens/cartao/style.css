@@ -13,9 +13,11 @@
     gap: 75px;
 }
 
-button{
+button {
     display: flex;
-    align-items: center;
-    justify-content: center;
+    text-align: center;
+    text-justify: center;
+    font-size: var(--paragraph-normal);
     color: var(--neutralBlack);
+    background-image: url(../../assets/imgs/button.png);
 }

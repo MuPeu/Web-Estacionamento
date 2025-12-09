@@ -1,0 +1,23 @@
+.saidaContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 100px;
+}
+
+.inputContainer {
+    display: flex;
+    justify-content: center;
+    padding-top: 195px;
+    gap: 75px
+}
+
+.buttonPagar {
+    font-size: var(--paragraph-normal);
+    color: var(--neutralBlack);
+    width: 315px;
+    height: 83px;
+    text-align: center;
+    text-justify: center;
+    background-image: url(../../assets/imgs/button.png);
+}
